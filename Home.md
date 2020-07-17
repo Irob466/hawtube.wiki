@@ -1,1 +1,1 @@
-Welcome to the hawtube wiki! Gollum!
+Welcome to the hawtube wiki! G-Gollum!
